@@ -11,3 +11,10 @@
     "developer": "C5least",
     "description": "In-game spam assistance"
 }
+"settings": {
+    "show-watermark": {
+        "name": "Show Watermark",
+        "type": "bool",
+        "default": true
+    }
+}
